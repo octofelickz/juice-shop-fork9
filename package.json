@@ -237,7 +237,7 @@
     "@typescript-eslint/parser": "6.18.1",
     "chai": "^4.2.0",
     "chai-as-promised": "^7.1.1",
-    "cross-spawn": "^7.0.3",
+    "cross-spawn": "^7.1.2",
     "cypress": "^13.6.1",
     "eslint": "^8.49.0",
     "eslint-config-standard-with-typescript": "^39.0.0",
